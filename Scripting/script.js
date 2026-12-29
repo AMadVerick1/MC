@@ -165,8 +165,8 @@ if (form) {
         '. This preview form is not connected to a live server yet — please send your enquiry directly to '
       );
       const emailLink = document.createElement('a');
-      emailLink.href = 'mailto:college@moripe.co.za';
-      emailLink.textContent = 'college@moripe.co.za';
+      emailLink.href = 'mailto:moripecollegemp@moripe.co.za';
+      emailLink.textContent = 'moripecollegemp@moripe.co.za';
       const sep = document.createTextNode(' or call/WhatsApp ');
       const waLink = document.createElement('a');
       waLink.href = 'https://wa.me/27615358773?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20Moripe%20College.';
@@ -319,9 +319,9 @@ function initActionSheets() {
           '<span class="sheet-action-icon" aria-hidden="true">☏</span>' +
           '<span><strong>Call Office Landline</strong><small>011 443 0114</small></span>' +
         '</a>' +
-        '<a class="sheet-action-tile" href="mailto:college@moripe.co.za">' +
+        '<a class="sheet-action-tile" href="mailto:moripecollegemp@moripe.co.za">' +
           '<span class="sheet-action-icon" aria-hidden="true">@</span>' +
-          '<span><strong>Email Documents</strong><small>college@moripe.co.za</small></span>' +
+          '<span><strong>Email Documents</strong><small>moripecollegemp@moripe.co.za</small></span>' +
         '</a>' +
         '<a class="sheet-action-tile" href="admissions.html#steps">' +
           '<span class="sheet-action-icon" aria-hidden="true">✓</span>' +

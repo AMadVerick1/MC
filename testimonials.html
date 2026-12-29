@@ -5,8 +5,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
-    content="Read student testimonials, alumni spotlights, and community impact highlights from Moripe College." />
-  <title>Stories &amp; Testimonials | Moripe College</title>
+    content="Explore Moripe College student stories, alumni spotlights, community workshops, and photo gallery." />
+  <title>Stories &amp; Gallery | Moripe College</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -56,132 +56,180 @@
   <main id="main-content">
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow">Success Stories &amp; Community Impact</span>
+        <span class="eyebrow">Success Stories &amp; Gallery</span>
         <h1>Real learners. <em>Real progress.</em></h1>
-        <p class="hero-lead">
-          Stories from Moripe College students, graduates, and community initiatives across Mpumalanga and beyond.
-        </p>
+        <p class="hero-lead">Alumni spotlights, student reviews, and a visual look inside learning at Moripe College.</p>
+        <div class="anchor-pills">
+          <a class="anchor-pill" href="#spotlights">Alumni Spotlights</a>
+          <a class="anchor-pill" href="#reviews">Testimonials Carousel</a>
+          <a class="anchor-pill" href="#gallery">Photo Gallery</a>
+        </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="spotlights">
       <div class="container">
         <div class="section-heading left">
           <span class="eyebrow">Alumni Spotlights</span>
-          <h2>Turning training into lasting impact.</h2>
+          <h2>Turning skills into impact.</h2>
         </div>
         <div class="spotlight-grid">
-          <article class="spotlight-card">
-            <span class="subject-label">Agribusiness Spotlight</span>
-            <h3>Kagiso Kabini — Ngangezwe Project</h3>
-            <p>
-              “My name is Kagiso Kabini from Verena, and I own Ngangezwe Project. Moripe College has been instrumental
-              in helping me achieve my dream of becoming a great farmer. They made me realize that farming is about
-              more than just planting and selling on the streets.”
-            </p>
-            <p>
-              “Moripe College broadened my perspective and gave me the tools to improve and excel in my business —
-              helping me become one of the youngest farmers poised to expand into the larger market by providing
-              high-quality vegetables, especially spinach.”
-            </p>
-            <div class="spotlight-meta">
-              <strong>Kagiso Kabini</strong> · Founder, Ngangezwe Project (Verena)
+          <article class="spotlight-card has-media">
+            <div class="spotlight-media">
+              <img src="./Assets/agribusiness-spotlight.jpg" alt="Illustrative agribusiness scene of spinach vegetable farming in Mpumalanga" />
+            </div>
+            <div class="spotlight-body">
+              <span class="subject-label">Agribusiness Story</span>
+              <h3>Kagiso Kabini — Ngangezwe Project</h3>
+              <p>
+                “Moripe College broadened my perspective and gave me the tools to grow Ngangezwe Project — helping me
+                supply quality vegetables and spinach to the larger market.”
+              </p>
+              <div class="spotlight-meta"><strong>Kagiso Kabini</strong> · Verena</div>
             </div>
           </article>
-          <article class="spotlight-card">
-            <span class="subject-label">In Tribute</span>
-            <h3>Matekola — A Legacy Rooted in the Soil</h3>
-            <p>
-              Moripe College remembers late alumnus Matekola, an agriculture graduate who transformed his skills
-              training into a thriving agribusiness and inspired fellow young entrepreneurs in his community.
-            </p>
-            <p>
-              His journey reflects our core belief: practical education paired with entrepreneurial vision builds
-              dignity, self-reliance, and lasting community value.
-            </p>
-            <div class="spotlight-meta">
-              <strong>Matekola</strong> · Moripe College Agriculture Alumnus
+          <article class="spotlight-card has-media">
+            <div class="spotlight-media">
+              <img src="./Assets/SDF.jpg" alt="Illustrative hands-on craft and entrepreneurship photography" />
+            </div>
+            <div class="spotlight-body">
+              <span class="subject-label">In Tribute</span>
+              <h3>Matekola — A Legacy Rooted in the Soil</h3>
+              <p>
+                Remembering late agriculture alumnus Matekola, who turned practical training into a thriving
+                agribusiness and inspired young entrepreneurs in his community.
+              </p>
+              <div class="spotlight-meta"><strong>Matekola</strong> · Agriculture Alumnus</div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-soft">
+    <section class="section section-soft" id="reviews">
       <div class="container">
         <div class="section-heading">
-          <span class="eyebrow">Student Testimonials</span>
+          <span class="eyebrow">Student Reviews</span>
           <h2>What our learners say</h2>
         </div>
-        <div class="feature-grid">
-          <article class="testimonial-card">
-            <blockquote>
-              “From my very first enquiry through to enrolment, the team at Moripe College supported me at every step.
-              The encouragement made all the difference in taking my studies seriously.”
-            </blockquote>
-            <div class="testimonial-author">
-              <strong>Thabo M.</strong>
-              <span>Matric Upgrade Student</span>
+        <div class="carousel" data-carousel aria-label="Student testimonials carousel">
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+              <div class="carousel-slide">
+                <article class="story-slide-card">
+                  <div class="story-slide-media">
+                    <img src="./Assets/graduates-celebration.jpg" alt="Happy graduates celebrating on campus" />
+                  </div>
+                  <div class="story-slide-content">
+                    <span class="eyebrow">Matric Rewrite</span>
+                    <blockquote>
+                      “Small class sizes and knowledgeable lecturers helped me upgrade my matric results and feel ready
+                      for university.”
+                    </blockquote>
+                    <div class="testimonial-author">
+                      <strong>Precious Z.</strong>
+                      <span>Matric Rewrite Student</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="carousel-slide">
+                <article class="story-slide-card">
+                  <div class="story-slide-media">
+                    <img src="./Assets/matric-classroom.jpg" alt="Focused classroom support" />
+                  </div>
+                  <div class="story-slide-content">
+                    <span class="eyebrow">Matric Upgrade</span>
+                    <blockquote>
+                      “From my first enquiry through to enrolment, the team supported me at every step and kept me
+                      motivated.”
+                    </blockquote>
+                    <div class="testimonial-author">
+                      <strong>Thabo M.</strong>
+                      <span>Matric Upgrade Student</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="carousel-slide">
+                <article class="story-slide-card">
+                  <div class="story-slide-media">
+                    <img src="./Assets/it-hub-lab.jpg" alt="IT hub computer lab training" />
+                  </div>
+                  <div class="story-slide-content">
+                    <span class="eyebrow">Skills Training</span>
+                    <blockquote>
+                      “I completed computer skills training with Moripe College, and within months I had the confidence
+                      to secure employment.”
+                    </blockquote>
+                    <div class="testimonial-author">
+                      <strong>David K.</strong>
+                      <span>Skills Training Graduate</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
             </div>
-          </article>
-          <article class="testimonial-card">
-            <blockquote>
-              “Small class sizes and knowledgeable lecturers helped me truly understand my subjects. I upgraded my
-              matric results and now feel ready to apply for university.”
-            </blockquote>
-            <div class="testimonial-author">
-              <strong>Precious Z.</strong>
-              <span>Matric Rewrite Student</span>
+          </div>
+          <div class="carousel-controls">
+            <div class="carousel-dots" aria-label="Choose testimonial slide"></div>
+            <div class="carousel-arrows">
+              <button class="carousel-btn" type="button" data-carousel-prev aria-label="Previous testimonial">‹</button>
+              <button class="carousel-btn" type="button" data-carousel-next aria-label="Next testimonial">›</button>
             </div>
-          </article>
-          <article class="testimonial-card">
-            <blockquote>
-              “I completed computer skills training with Moripe College, and within months I had the practical
-              confidence I needed to secure employment.”
-            </blockquote>
-            <div class="testimonial-author">
-              <strong>David K.</strong>
-              <span>Skills Training Graduate</span>
-            </div>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="gallery">
       <div class="container">
         <div class="section-heading">
-          <span class="eyebrow">Community &amp; Outreach</span>
-          <h2>Initiatives across Mpumalanga &amp; Free State</h2>
-          <p>
-            Highlights from Moripe College workshops, school outreach, and collaborative skills programmes.
-          </p>
+          <span class="eyebrow">Photo Gallery</span>
+          <h2>Learning, skills &amp; community.</h2>
+          <p>Click any photo to view full size, or filter by category.</p>
         </div>
-        <div class="journey-grid three">
-          <article class="journey-card">
-            <span class="journey-year">Partnerships</span>
-            <h3>W&amp;R SETA &amp; Cooperative Workshops</h3>
-            <p>
-              Collaborative entrepreneurship and skills workshops supporting local cooperatives — including the
-              Shandapa cooperative entrepreneurship initiative.
-            </p>
-          </article>
-          <article class="journey-card">
-            <span class="journey-year">Leadership &amp; Finance</span>
-            <h3>Governance &amp; Wealth Management</h3>
-            <p>
-              Regional leadership and governance workshops in Mpumalanga alongside Wealth Management Skills programmes
-              reaching communities in Mpumalanga and the Free State.
-            </p>
-          </article>
-          <article class="journey-card">
-            <span class="journey-year">Youth Outreach</span>
-            <h3>Winter Classes &amp; School Visits</h3>
-            <p>
-              Academic outreach including winter revision classes, Youth Month programmes, and learner engagement
-              visits such as Vumabesala Secondary School.
-            </p>
-          </article>
+
+        <div class="gallery-filters" data-gallery-filter="#main-gallery" role="tablist" aria-label="Filter gallery photos">
+          <button class="filter-pill is-active" type="button" data-filter="all">All (8)</button>
+          <button class="filter-pill" type="button" data-filter="academics">Academics</button>
+          <button class="filter-pill" type="button" data-filter="skills">Skills &amp; Tech</button>
+          <button class="filter-pill" type="button" data-filter="community">Campus &amp; Community</button>
+        </div>
+
+        <div class="gallery-grid" id="main-gallery">
+          <button class="gallery-item" type="button" data-category="academics" data-lightbox="main-gallery" data-label="Academics" data-title="Matric Rewrite Classroom">
+            <img src="./Assets/matric-classroom.jpg" alt="Learners studying for Matric Rewrite" />
+            <span class="gallery-caption"><small>Academics</small><span>Matric Rewrite Class</span></span>
+          </button>
+          <button class="gallery-item" type="button" data-category="academics" data-lightbox="main-gallery" data-label="Academics" data-title="Grade 10–12 Small-Group Tutoring">
+            <img src="./Assets/tutoring-session.jpg" alt="Tutor helping high-school learners" />
+            <span class="gallery-caption"><small>Academics</small><span>Tutoring Session</span></span>
+          </button>
+          <button class="gallery-item" type="button" data-category="academics" data-lightbox="main-gallery" data-label="Adults" data-title="AET Interactive Workshop">
+            <img src="./Assets/aet-workshop.jpg" alt="Adult learners in an AET workshop" />
+            <span class="gallery-caption"><small>Academics</small><span>AET Workshop</span></span>
+          </button>
+          <button class="gallery-item" type="button" data-category="skills" data-lightbox="main-gallery" data-label="Skills & Tech" data-title="IT Hub & Digital Literacy Lab">
+            <img src="./Assets/it-hub-lab.jpg" alt="Students working in IT hub computer lab" />
+            <span class="gallery-caption"><small>Skills &amp; Tech</small><span>IT Hub Lab</span></span>
+          </button>
+          <button class="gallery-item" type="button" data-category="skills" data-lightbox="main-gallery" data-label="Vocational" data-title="Hands-On Technical Training">
+            <img src="./Assets/Technical Team.png" alt="Vocational team in safety gear" />
+            <span class="gallery-caption"><small>Skills &amp; Tech</small><span>Technical Team</span></span>
+          </button>
+          <button class="gallery-item" type="button" data-category="skills" data-lightbox="main-gallery" data-label="Artisan Skills" data-title="Craft & Enterprise Training">
+            <img src="./Assets/SDF.jpg" alt="Artisan demonstrating practical woodworking skills" />
+            <span class="gallery-caption"><small>Skills &amp; Tech</small><span>Enterprise Craft</span></span>
+          </button>
+          <button class="gallery-item" type="button" data-category="community" data-lightbox="main-gallery" data-label="Community" data-title="Graduation Celebration">
+            <img src="./Assets/graduates-celebration.jpg" alt="Graduates celebrating with certificates" />
+            <span class="gallery-caption"><small>Community</small><span>Graduation Day</span></span>
+          </button>
+          <button class="gallery-item" type="button" data-category="community" data-lightbox="main-gallery" data-label="Agribusiness" data-title="Mpumalanga Vegetable Farming">
+            <img src="./Assets/agribusiness-spotlight.jpg" alt="Spinach farming in Mpumalanga" />
+            <span class="gallery-caption"><small>Community</small><span>Agribusiness Growth</span></span>
+          </button>
         </div>
       </div>
     </section>
@@ -189,13 +237,12 @@
     <section class="section section-soft">
       <div class="container callout">
         <div>
-          <span class="eyebrow">Write your own story</span>
-          <h2>Start your journey with Moripe College.</h2>
-          <p>Explore our pathways or send an enquiry to our admissions office today.</p>
+          <span class="eyebrow">Community Outreach</span>
+          <h2>W&amp;R SETA, leadership workshops &amp; school visits.</h2>
+          <p>Active across Mpumalanga and Free State — including Shandapa cooperative and Vumabesala Secondary outreach.</p>
         </div>
         <div class="callout-actions">
-          <a class="button button-red" href="contact.html#enquiry">Enquire / Apply <span aria-hidden="true">→</span></a>
-          <a class="button button-outline" href="programmes.html">View programmes</a>
+          <a class="button button-red" href="contact.html?programme=Partnerships%20%2F%20General%20Enquiry#enquiry">Partner with us <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -214,7 +261,7 @@
         <a href="about.html">About Us</a>
         <a href="programmes.html">Programmes</a>
         <a href="admissions.html">Admissions &amp; Fees</a>
-        <a href="testimonials.html">Stories &amp; Testimonials</a>
+        <a href="testimonials.html">Stories &amp; Gallery</a>
         <a href="contact.html">Contact Us</a>
       </div>
       <div>
@@ -231,13 +278,18 @@
     </div>
   </footer>
 
-  <a class="whatsapp-fab"
-    href="https://wa.me/27615358773?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20Moripe%20College%20programmes."
-    target="_blank" rel="noopener" aria-label="Chat with Moripe College on WhatsApp">
-    <svg viewBox="0 0 32 32" aria-hidden="true">
-      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.55 1.74 6.53L3 29l6.68-1.72A12.94 12.94 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.6c-2.06 0-4.08-.56-5.84-1.62l-.42-.25-3.96 1.02 1.06-3.86-.27-.44A10.56 10.56 0 0 1 5.4 16c0-5.85 4.75-10.6 10.6-10.6S26.6 10.15 26.6 16 21.85 26.6 16 26.6zm5.8-7.93c-.32-.16-1.88-.93-2.17-1.03-.29-.11-.5-.16-.72.16-.21.32-.82 1.03-1 1.24-.19.21-.37.24-.69.08-.32-.16-1.34-.49-2.55-1.57-.94-.84-1.58-1.88-1.76-2.2-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.72-.98-2.36-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.08 1.31 3.3c.16.21 2.26 3.45 5.48 4.84.77.33 1.37.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.88-.77 2.15-1.51.27-.74.27-1.38.19-1.51-.08-.13-.29-.21-.61-.37z" />
-    </svg>
-  </a>
+  <div class="floating-dock">
+    <button class="dock-quick-btn" type="button" data-open-sheet="quick-actions" aria-label="Open quick apply and contact actions">
+      <span>Quick Apply</span>
+    </button>
+    <a class="whatsapp-fab"
+      href="https://wa.me/27615358773?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20Moripe%20College%20programmes."
+      target="_blank" rel="noopener" aria-label="Chat with Moripe College on WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.55 1.74 6.53L3 29l6.68-1.72A12.94 12.94 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.6c-2.06 0-4.08-.56-5.84-1.62l-.42-.25-3.96 1.02 1.06-3.86-.27-.44A10.56 10.56 0 0 1 5.4 16c0-5.85 4.75-10.6 10.6-10.6S26.6 10.15 26.6 16 21.85 26.6 16 26.6zm5.8-7.93c-.32-.16-1.88-.93-2.17-1.03-.29-.11-.5-.16-.72.16-.21.32-.82 1.03-1 1.24-.19.21-.37.24-.69.08-.32-.16-1.34-.49-2.55-1.57-.94-.84-1.58-1.88-1.76-2.2-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.72-.98-2.36-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.08 1.31 3.3c.16.21 2.26 3.45 5.48 4.84.77.33 1.37.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.88-.77 2.15-1.51.27-.74.27-1.38.19-1.51-.08-.13-.29-.21-.61-.37z" />
+      </svg>
+    </a>
+  </div>
 
   <script src="./Scripting/script.js"></script>
 </body>
